@@ -1,5 +1,6 @@
 {
   "expo": {
+    "scheme": "frontend",
     "name": "frontend",
     "slug": "frontend",
     "version": "1.0.0",
@@ -20,10 +21,21 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.fops237.InvengoApp"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "5f7d8383-ca7d-485b-a78d-8370523ec2a0"
+      }
     }
   }
 }
